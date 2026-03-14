@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 195 20% 98%;
+  --foreground: 218 31% 19%;
+  --card: 0 0% 100%;
+  --card-foreground: 218 31% 19%;
+  --primary: 24 95% 53%;
+  --primary-foreground: 180 100% 98%;
+  --muted: 190 18% 92%;
+  --muted-foreground: 215 15% 41%;
+  --border: 188 13% 85%;
+  --ring: 24 95% 53%;
+}
+
+.dark {
+  --background: 215 42% 10%;
+  --foreground: 210 40% 96%;
+  --card: 220 33% 14%;
+  --card-foreground: 210 40% 96%;
+  --primary: 173 80% 42%;
+  --primary-foreground: 220 40% 10%;
+  --muted: 220 26% 18%;
+  --muted-foreground: 214 20% 73%;
+  --border: 219 18% 24%;
+  --ring: 173 80% 42%;
+}
+
+* {
+  @apply border-border;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+  font-family:
+    var(--font-sans, "Plus Jakarta Sans"),
+    Inter,
+    "Segoe UI",
+    sans-serif;
+  background-image:
+    radial-gradient(circle at top left, rgba(249, 115, 22, 0.06), transparent 24%),
+    radial-gradient(circle at bottom right, rgba(59, 130, 246, 0.08), transparent 28%);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family:
+    var(--font-sans, "Plus Jakarta Sans"),
+    Inter,
+    "Segoe UI",
+    sans-serif;
+}
+
+a {
+  @apply transition-colors;
+}
